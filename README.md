@@ -1,7 +1,9 @@
+# DISCONTINUED
+> [!CAUTION]
+> This project is discontinued and just stays here for nostalgic reasons. It is not working anymore.
+
 # TrashSearch
 Searching the TrashPanda OSINT bot API to check if your email/domain or password was leaked.
-
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=rndinfosecguy)](https://github.com/anuraghazra/github-readme-stats)
 
 ```console
 $ python3 TrashSearch.py -h
